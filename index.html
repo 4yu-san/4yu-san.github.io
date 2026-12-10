@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aayush Abhyankar, technical artist portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=JetBrains+Mono&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0} a{color:#ff6f9c;text-decoration:none} a:hover{color:#ffd166}</style>
+<style>*{box-sizing:border-box}</style>
+</head>
+<body>
+<div style="color: #f4f2ff; font-family: Inter, sans-serif; font-size: 16px; background-color: #EEA4BB">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 80px">
+<nav style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; padding-top: 24px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; display: inline-flex; align-items: center">Aayush Abhyankar</span>
+<div style="display: flex; gap: 24px"><a href="#work" style="display: inline-flex; align-items: center; min-height: 44px">Work</a><a href="#about" style="display: inline-flex; align-items: center; min-height: 44px">About</a><a href="#contact" style="display: inline-flex; align-items: center; min-height: 44px">Contact</a></div>
+</nav>
+<header style="display: flex; flex-direction: column; gap: 24px">
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(40px, 7vw, 76px); line-height: 1.05; max-width: 900px">I build game mechanics, shaders and tools.</h1>
+<p style="margin: 0; font-size: 20px; line-height: 1.6; color: #322E2D; max-width: 640px">IT engineering student in Mumbai, working toward a technical artist or pipeline TD role.</p>
+</header>
+<section id="work" style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+<img src="media/movement-showcase.gif" alt="Grapple-W gameplay: swinging between red blocks with a grapple gun" style="flex: 1 1 520px; min-width: 0; width: 100%; border-radius: 8px">
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 16px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #ffd166">Playable on itch.io</span>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px">Grapple-W</h2>
+<p style="margin: 0; line-height: 1.6; color: #322E2D">A first-person parkour game about keeping momentum. Swing on a spring-joint grapple, slide, and race your best time. The base movement follows Dani's tutorial.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; color: #ffd166"><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 13px; border: 1px solid rgb(74, 69, 128); padding: 4px 10px; border-radius: 4px">Unity 6</span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 13px; border: 1px solid rgb(74, 69, 128); padding: 4px 10px; border-radius: 4px">C#</span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 13px; border: 1px solid rgb(74, 69, 128); padding: 4px 10px; border-radius: 4px">ShaderLab / HLSL</span><span style="font-family: &quot;JetBrains Mono&quot;, monospace; font-size: 13px; border: 1px solid rgb(74, 69, 128); padding: 4px 10px; border-radius: 4px">Physics</span></div>
+<div style="display: flex; gap: 24px"><a href="https://4yu-san.itch.io/grapple-w" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 600">Play it →</a><a href="https://github.com/4yu-san/Grapple-W" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 600">View code →</a></div>
+</div>
+</section>
+<section style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px">Hand-written shaders</h2>
+<p style="margin: 0; line-height: 1.6; color: #322E2D">The pulsing end zone in Grapple-W offsets vertex height with a radial wave and uses the same value for colour. No Shader Graph.</p>
+</div>
+<img src="media/screenshot-endzone.gif" alt="Animated wave shader with bands of orange and grey" style="flex: 0 1 360px; width: 100%; min-width: 0; border-radius: 8px">
+</section>
+<section style="display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px">More game work</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px"><article style="display: flex; flex-direction: column; gap: 16px; background: #1b1844; border: 1px solid #332e68; border-radius: 8px; padding: 24px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #ffd166">Unity mechanic</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Graffiti spray painting</h3>
+<p style="margin: 0; line-height: 1.6; color: #cfcbef">Spray paint onto 3D objects in real time. A cone of raycasts finds the hit points, and a brush shader draws into each object's paint mask on the GPU. The spray widens and fades with distance.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; border: 1px solid #4a4580; color: #cfcbef; padding: 4px 10px; border-radius: 4px">Unity</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; border: 1px solid #4a4580; color: #cfcbef; padding: 4px 10px; border-radius: 4px">C#</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; border: 1px solid #4a4580; color: #cfcbef; padding: 4px 10px; border-radius: 4px">HLSL</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; border: 1px solid #4a4580; color: #cfcbef; padding: 4px 10px; border-radius: 4px">Render textures</span></div>
+<a href="https://github.com/4yu-san/graffiti-unity-mechanic" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 600">View code →</a>
+</article><article style="display: flex; flex-direction: column; gap: 16px; background: #1b1844; border: 1px solid #332e68; border-radius: 8px; padding: 24px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #ffd166">In progress</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Grapple VR</h3>
+<p style="margin: 0; line-height: 1.6; color: #cfcbef">Taking grapple movement into VR. The physics rig resizes and re-centres the body collider to follow the headset.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; border: 1px solid #4a4580; color: #cfcbef; padding: 4px 10px; border-radius: 4px">Unity</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; border: 1px solid #4a4580; color: #cfcbef; padding: 4px 10px; border-radius: 4px">XR</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; border: 1px solid #4a4580; color: #cfcbef; padding: 4px 10px; border-radius: 4px">C#</span></div>
+<a href="https://github.com/4yu-san/GrappleVR_v2" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 600">View code →</a>
+</article><article style="display: flex; flex-direction: column; gap: 16px; background: #1b1844; border: 1px solid #332e68; border-radius: 8px; padding: 24px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #ffd166">In progress</span>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Inventory system</h3>
+<p style="margin: 0; line-height: 1.6; color: #cfcbef">A Resident Evil-style inventory, starting with an item model and a UI grid that builds its slots from the item list.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; border: 1px solid #4a4580; color: #cfcbef; padding: 4px 10px; border-radius: 4px">Unity</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; border: 1px solid #4a4580; color: #cfcbef; padding: 4px 10px; border-radius: 4px">C#</span><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; border: 1px solid #4a4580; color: #cfcbef; padding: 4px 10px; border-radius: 4px">UI</span></div>
+<a href="https://github.com/4yu-san/RE_InventorySystem" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 600">View code →</a>
+</article></div>
+</section>
+<section id="about" style="display: flex; flex-direction: column; gap: 16px; max-width: 720px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px">About</h2>
+<p style="margin: 0; line-height: 1.7; color: #322e2d">I am in my third year of IT engineering and have worked with Unity, shaders and cloud platforms (GCP, Azure, AWS). Longer term, I want to build pipeline tools for game studios.</p>
+</section>
+<footer id="contact" style="display: flex; flex-direction: column; gap: 16px; border-top: 1px solid #332e68; padding: 40px 0 64px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px">Contact</h2>
+<p style="margin: 0">abhyankaraayush@gmail.com<br></p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px"><a href="https://github.com/4yu-san" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 600">GitHub →</a><a href="https://4yu-san.itch.io" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 600">itch.io →</a><a href="https://www.linkedin.com/in/aayush-abhyankar-6647a4342/" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 600">LinkedIn →</a><a href="https://x.com/taustaze" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 600">X →</a><a href="https://www.instagram.com/taustaze" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 600">Instagram →</a></div>
+</footer>
+</div>
+</div>
+</body>
+</html>
